@@ -1,5 +1,7 @@
 # Employee Promotion Evaluation 🚀
 
+![Demo](docs/demo.gif)
+
 ## 📌 Overview
 This project predicts whether an employee is eligible for a promotion based on HR data.  
 It applies **Machine Learning classification models** to analyze features such as experience, KPIs, and training scores.
